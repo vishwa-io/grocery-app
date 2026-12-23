@@ -91,3 +91,37 @@ footer{margin-top:0}
  .hero{margin:0 8px;height:auto;min-height:560px;border-radius:12px}
  .shop-section{padding-left:18px;padding-right:18px}
 }
+
+
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,500;1,600&display=swap');
+/* Full-bleed editorial FALANA hero inspired by the supplied KOFFIE reference. */
+.site-frame{position:relative}
+.topbar{position:absolute;z-index:10;top:0;left:0;right:0;height:70px;padding:0 3.2%;background:transparent;border:0;color:#fff}
+.topbar .brand{color:#fff;font-size:14px;letter-spacing:1.7px}
+.topbar .brand-mark{display:none}
+.topbar .brand small{color:#ffffffbd;font-size:7px}
+.topbar .nav-links a,.topbar .nav-admin{color:#fff;font-size:10px}
+.topbar .cart-trigger{color:#fff;border-color:#ffffff8a;background:#ffffff12;border-radius:30px;padding:8px 12px}
+.topbar .cart-trigger b{background:#f4d85d;color:#26251f}
+.topbar .menu-trigger{color:#fff}
+.hero{height:min(100svh,900px);min-height:590px;margin:0;border-radius:0;padding:0;display:block;position:relative;overflow:hidden;isolation:isolate;background:#897b91 url('/Sunlit%20Lavender%20Market%20Still%20Life.png') center center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(25,19,29,.22),transparent 38%,rgba(16,25,14,.12) 72%,rgba(12,20,12,.45))}
+.hero-brand-word{position:absolute;z-index:1;top:9%;left:50%;transform:translateX(-50%);width:100%;text-align:center;white-space:nowrap;color:#ffe36d;font:clamp(100px,19vw,270px)/.82 'Bowlby One SC',sans-serif;letter-spacing:-.055em;text-shadow:0 3px 18px #463c3222;pointer-events:none}
+.hero-script{position:absolute;z-index:2;top:32%;left:18%;margin:0;color:#312331;font:italic clamp(17px,2.3vw,30px) 'Playfair Display',serif;transform:rotate(-7deg)}
+.hero-order{position:absolute;z-index:3;top:25px;right:9%;display:flex;align-items:center;gap:20px;border:1px solid #ffffffa8;border-radius:30px;padding:8px 15px;color:#fff;text-decoration:none;font:9px 'DM Mono';letter-spacing:.4px;background:#ffffff0d;backdrop-filter:blur(8px)}
+.hero-order svg{width:25px;height:25px;padding:5px;border:1px solid #ffffff9c;border-radius:50%}
+.hero-bottom-left,.hero-bottom-right{position:absolute;z-index:2;bottom:25px;color:#fff;font:9px/1.5 'DM Mono';text-shadow:0 1px 5px #0008}
+.hero-bottom-left{left:3.2%}
+.hero-bottom-right{right:3.2%;text-align:right}
+.hero-copy,.hero-promo,.hero-side-note{display:none}
+.shop-section{padding-top:80px}
+@media(max-width:650px){
+ .topbar{height:62px;padding:0 17px}
+ .topbar .nav-links{display:none}
+ .topbar .menu-trigger{display:block}
+ .hero{height:calc(100svh - 0px);min-height:610px;background-position:53% center}
+ .hero-brand-word{top:17%;font-size:clamp(76px,20vw,132px);letter-spacing:-.06em}
+ .hero-script{top:31%;left:9%;font-size:17px}
+ .hero-order{top:76px;right:18px}
+ .hero-bottom-left,.hero-bottom-right{bottom:20px;font-size:8px}
+}
