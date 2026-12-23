@@ -68,16 +68,11 @@ function App() {
 
     <main>
       <section className="hero">
-        <div className="hero-shade"/>
-        <div className="hero-copy">
-          <p className="hero-kicker"><span/> YOUR NEIGHBOURHOOD GROCERY STORE</p>
-          <h1>Fresh groceries.<br/>Simple <em>shopping.</em></h1>
-          <p className="hero-description">Everyday essentials, little treats and familiar favourites — all just around the corner.</p>
-          <a className="primary-link" href="#shop">Shop now <span className="hero-arrow"><ArrowUpRight size={19}/></span></a>
-          <div className="hero-proof"><span className="proof-avatars"><i>F</i><i>A</i><i>L</i></span><span><b>FALANA</b><small>Your local everyday store</small></span></div>
-        </div>
-        <div className="hero-promo"><div className="promo-image"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=420&q=85" alt="Fresh vegetables"/></div><div className="promo-copy"><span>THE GOOD STUFF</span><b>Freshness, every day.</b><small>All your daily essentials in one place.</small><a href="#shop">Explore the shelves <ArrowUpRight size={14}/></a></div><span className="promo-spark">✳</span></div>
-        <span className="hero-side-note">GOOD THINGS LIVE AROUND THE CORNER · FALANA</span>
+        <div className="hero-brand-word" aria-hidden="true">FALANA</div>
+        <p className="hero-script">The Everyday Store</p>
+        <a className="hero-order" href="#shop">Explore <ArrowUpRight size={15}/></a>
+        <span className="hero-bottom-left">Good things.<br/>Every day.</span>
+        <span className="hero-bottom-right">EST. 2026<br/>YOUR NEIGHBOURHOOD</span>
       </section>
 
       <section className="shop-section" id="shop">
