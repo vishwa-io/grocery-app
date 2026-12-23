@@ -68,11 +68,13 @@ function App() {
 
     <main>
       <section className="hero">
+        <div className="hero-grain" aria-hidden="true"/>
         <div className="hero-brand-word" aria-hidden="true">FALANA</div>
         <p className="hero-script">The Everyday Store</p>
-        <a className="hero-order" href="#shop">Explore <ArrowUpRight size={15}/></a>
-        <span className="hero-bottom-left">Good things.<br/>Every day.</span>
-        <span className="hero-bottom-right">EST. 2026<br/>YOUR NEIGHBOURHOOD</span>
+        <div className="hero-edition">A LITTLE SHOP FOR EVERYDAY LIVING</div>
+        <a className="hero-order" href="#shop">Shop the shelves <ArrowUpRight size={15}/></a>
+        <span className="hero-bottom-left">Picked with care.<br/>Kept close to home.</span>
+        <span className="hero-bottom-right">FALANA GROCERY<br/>YOUR NEIGHBOURHOOD STORE</span>
       </section>
 
       <section className="shop-section" id="shop">
