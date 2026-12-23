@@ -72,7 +72,6 @@ function App() {
         <div className="hero-brand-word" aria-hidden="true">FALANA</div>
         <p className="hero-script">The Everyday Store</p>
         <div className="hero-edition">A LITTLE SHOP FOR EVERYDAY LIVING</div>
-        <a className="hero-order" href="#shop">Shop the shelves <ArrowUpRight size={15}/></a>
         <span className="hero-bottom-left">Picked with care.<br/>Kept close to home.</span>
         <span className="hero-bottom-right">FALANA GROCERY<br/>YOUR NEIGHBOURHOOD STORE</span>
       </section>
