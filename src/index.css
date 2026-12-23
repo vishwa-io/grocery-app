@@ -72,3 +72,22 @@ footer{margin-top:0}
  .hero-side-note{display:none}
  .shop-section{padding:55px 16px 65px}
 }
+
+/* Layout correction: remove the oversized sage canvas; keep the hero as the visual feature. */
+:root,body{background:#f7f5ef}
+.app-shell{min-height:100vh;padding:0;background:#f7f5ef}
+.site-frame{width:100%;max-width:none;margin:0;border:0;border-radius:0;box-shadow:none;background:#f7f5ef}
+.topbar{padding-left:5.8%;padding-right:5.8%;border-bottom:1px solid #e4e2d9}
+.hero{border-radius:18px;margin:0 18px;height:clamp(440px,49vw,560px);min-height:440px}
+.shop-section{background:#f7f5ef;padding-left:7%;padding-right:7%}
+.category{border-radius:4px}
+.cart-trigger{border-radius:5px}
+.product-image{border-radius:0}
+.product-card{border-radius:0}
+@media(max-width:650px){
+ .app-shell{padding:0}
+ .site-frame{border:0;border-radius:0}
+ .topbar{padding-left:16px;padding-right:16px}
+ .hero{margin:0 8px;height:auto;min-height:560px;border-radius:12px}
+ .shop-section{padding-left:18px;padding-right:18px}
+}
