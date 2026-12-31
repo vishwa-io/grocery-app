@@ -69,11 +69,6 @@ function App() {
     <main>
       <section className="hero">
         <div className="hero-grain" aria-hidden="true"/>
-        <div className="hero-brand-lockup">
-          <span className="hero-brand-mark">✿</span>
-          <span className="hero-brand-name">FALANA</span>
-          <span className="hero-brand-year">EST. 2024</span>
-        </div>
         <div className="hero-produce">
           <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=1600&q=90" alt="Fresh vine tomatoes on a dark table"/>
         </div>
