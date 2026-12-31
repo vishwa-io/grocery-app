@@ -209,3 +209,25 @@ footer>button{background:none;border:0}
  footer{padding-bottom:85px}
  .quick-add{display:none}
 }
+
+/* Dedicated product detail page */
+.product-page{min-height:calc(100svh - 176px);padding:34px 7% 90px;background:#000;color:#eae7e1}
+.product-page-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}
+.product-back{display:flex;align-items:center;gap:7px;padding:9px 0;border:0;background:none;color:#a6a5a1;font-size:14px}
+.product-back svg{transform:rotate(180deg)}
+.product-page-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);gap:clamp(35px,7vw,100px);align-items:center;max-width:1160px;margin:0 auto}
+.product-page-photo{height:min(66vw,650px);min-height:430px;overflow:hidden;border-radius:18px;background:#1c1e1c}
+.product-page-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.product-page-info{padding:25px 0}
+.product-page-info h1{max-width:520px;margin:0 0 15px;font-size:clamp(46px,6vw,78px);font-weight:500;line-height:.9;letter-spacing:-2.5px}
+.product-page-sub{margin:0 0 34px;color:#a6a5a1;font-size:16px}
+.product-page-facts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.product-page-facts>div{display:flex;flex-direction:column;gap:8px;padding:18px;background:#1c1e1c;border-radius:10px}
+.product-page-facts span{font:9px 'DM Mono';letter-spacing:1px;color:#a6a5a1}
+.product-page-facts strong{font-size:15px;font-weight:500}
+.product-page-description{margin:27px 0;color:#a6a5a1;font-size:15px;line-height:1.45}
+.product-page-purchase{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:22px;border-top:1px solid #30312e}
+.product-page-purchase>div strong{font-size:29px;font-weight:600}
+.product-page-purchase>div span{font-size:12px;color:#a6a5a1}
+.product-page-purchase .whatsapp-button{width:auto;min-width:175px;margin:0}
+@media(max-width:700px){.product-page{min-height:calc(100svh - 130px);padding:20px 17px 85px}.product-page-top{margin-bottom:17px}.product-page-layout{grid-template-columns:1fr;gap:0}.product-page-photo{height:54vh;min-height:280px;max-height:470px;border-radius:14px}.product-page-info{padding:25px 2px}.product-page-info h1{font-size:clamp(43px,12vw,60px);letter-spacing:-1.7px}.product-page-sub{margin-bottom:23px}.product-page-facts>div{padding:14px}.product-page-description{margin:20px 0}.product-page-purchase{align-items:center}.product-page-purchase .whatsapp-button{min-width:150px;padding:13px 12px;font-size:12px}}
