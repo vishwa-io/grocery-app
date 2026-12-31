@@ -69,11 +69,19 @@ function App() {
     <main>
       <section className="hero">
         <div className="hero-grain" aria-hidden="true"/>
-        <div className="hero-brand-word" aria-hidden="true">FALANA</div>
-        <p className="hero-script">The Everyday Store</p>
-        <div className="hero-edition">A LITTLE SHOP FOR EVERYDAY LIVING</div>
-        <span className="hero-bottom-left">Picked with care.<br/>Kept close to home.</span>
-        <span className="hero-bottom-right">FALANA GROCERY<br/>YOUR NEIGHBOURHOOD STORE</span>
+        <div className="hero-brand-lockup">
+          <span className="hero-brand-mark">✿</span>
+          <span className="hero-brand-name">FALANA</span>
+          <span className="hero-brand-year">EST. 2024</span>
+        </div>
+        <div className="hero-produce">
+          <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=1600&q=90" alt="Fresh vine tomatoes on a dark table"/>
+        </div>
+        <div className="hero-bottom">
+          <h1>A quieter kind<br/>of abundance.</h1>
+          <p>Everyday essentials, thoughtfully picked<br className="desktop-break"/> and brought closer to your table.</p>
+          <a className="hero-cta" href="#shop">Explore the market <ArrowUpRight size={18}/></a>
+        </div>
       </section>
 
       <section className="shop-section" id="shop">
